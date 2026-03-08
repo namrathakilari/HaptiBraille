@@ -1,4 +1,4 @@
-# 🤲 HaptiBraille – Real-Time Speech-to-Braille Watch Concept
+#  HaptiBraille – Real-Time Speech-to-Braille Watch Concept
 
 > **Assistive Wearable Technology Concept** — Converting spoken words into Braille patterns in real time through haptic feedback on the wrist.
 
@@ -6,7 +6,7 @@ HaptiBraille is a wearable assistive device concept designed to help visually im
 
 ---
 
-## 💡 Concept Overview
+##  Concept Overview
 
 Visually impaired individuals often struggle to access real-time spoken information in environments like classrooms, meetings, or public spaces. HaptiBraille addresses this by:
 
@@ -16,19 +16,19 @@ Visually impaired individuals often struggle to access real-time spoken informat
 
 ---
 
-## 🚀 Features
+##  Features
 
 | Feature | Description |
 |---|---|
-| 🎤 **Real-Time Speech Recognition** | Captures live audio using Google Speech Recognition |
-| ⠿ **Speech-to-Braille Conversion** | Maps recognized text to Unicode Braille characters instantly |
-| 🔇 **Noise Calibration** | Adjusts for ambient noise before listening for accurate recognition |
-| ⌚ **Wearable Concept** | Designed for watch form factor with haptic actuators on the wrist |
-| ♿ **Accessibility Focused** | Built entirely to assist visually impaired individuals |
+|  **Real-Time Speech Recognition** | Captures live audio using Google Speech Recognition |
+|  **Speech-to-Braille Conversion** | Maps recognized text to Unicode Braille characters instantly |
+|  **Noise Calibration** | Adjusts for ambient noise before listening for accurate recognition |
+|  **Wearable Concept** | Designed for watch form factor with haptic actuators on the wrist |
+|  **Accessibility Focused** | Built entirely to assist visually impaired individuals |
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ```
 Microphone Input
@@ -48,7 +48,7 @@ Unicode Braille Output → Haptic Actuator Patterns on Wrist
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -60,7 +60,7 @@ Unicode Braille Output → Haptic Actuator Patterns on Wrist
 
 ---
 
-## ⚙️ Setup & Usage
+##  Setup & Usage
 
 ### Install Dependencies
 
@@ -79,16 +79,16 @@ python braille.py
 ### Output Example
 
 ```
-🔈 Calibrating for ambient noise... Please wait.
-🎤 Listening... Speak now:
+ Calibrating for ambient noise... Please wait.
+ Listening... Speak now:
 
-🗣 You said: HELLO WORLD
-⠿ Braille Output: ⠓⠑⠇⠇⠕ ⠺⠕⠗⠇⠙
+ You said: HELLO WORLD
+ Braille Output: ⠓⠑⠇⠇⠕ ⠺⠕⠗⠇⠙
 ```
 
 ---
 
-## ⠿ Braille Mapping
+##  Braille Mapping
 
 Supports full A–Z alphabet plus common punctuation:
 
@@ -113,7 +113,7 @@ Supports full A–Z alphabet plus common punctuation:
 
 ---
 
-## 🔮 Future Scope
+##  Future Scope
 
 - Integrate with physical haptic actuator hardware (6-pin Braille cell motor array)
 - Build a compact PCB for watch form factor
@@ -123,7 +123,7 @@ Supports full A–Z alphabet plus common punctuation:
 
 ---
 
-## 💰 Cost
+##  Cost
 
 | Component | Cost |
 |---|---|
@@ -133,7 +133,7 @@ Supports full A–Z alphabet plus common punctuation:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 braille.py      # Core speech-to-Braille conversion script
@@ -142,6 +142,6 @@ README.md       # This file
 
 ---
 
-## ♿ Impact
+##  Impact
 
 HaptiBraille aims to bridge the communication gap for visually impaired individuals in real-world environments — giving them silent, private, and real-time access to spoken information through the sense of touch.
